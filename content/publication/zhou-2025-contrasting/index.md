@@ -11,4 +11,5 @@ publication: "*Physical Review Letters* 134, 176902"
 links:
 - name: URL
   url: https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.134.176902
+pdf = "paper.pdf"
 ---
