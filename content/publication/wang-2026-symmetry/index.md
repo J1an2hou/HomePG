@@ -11,5 +11,5 @@ publication_types:
 publication: "*Nano Letters* in press"
 links:
 - name: URL
-  url: https://doi.org/
+  url: https://doi.org/10.1021/acs.nanolett.6c04688
 ---
