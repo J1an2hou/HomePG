@@ -1,5 +1,5 @@
 ---
-title: "Atomic-Scale Visualization of Moire-Modulated Electronic States in a CrBr3/Fe3GeTe2 Ferromagnetic Heterostructure."
+title: "Atomic-Scale Visualization of Moir\'e-Modulated Electronic States in a CrBr3/Fe3GeTe2 Ferromagnetic Heterostructure"
 authors:
 - Yuping Chen
 - Qianqian Xue
